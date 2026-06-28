@@ -1,0 +1,21 @@
+name: superkassa-ios
+options:
+  bundleIdPrefix: kz.mybrain
+targets:
+  superkassa-ios:
+    type: application
+    platform: iOS
+    deploymentTarget: "15.0"
+    sources:
+      - path: superkassa-ios
+    dependencies:
+      - package: OfdNetworkClient
+    settings:
+      base:
+        CODE_SIGN_IDENTITY: "iPhone Developer"
+        CODE_SIGN_STYLE: Automatic
+        GENERATE_INFOPLIST_FILE: YES
+packages:
+  OfdNetworkClient:
+    url: https://github.com/texport/ofd-network-client.git
+    from: 1.1.0

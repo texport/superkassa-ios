@@ -6,9 +6,11 @@
 //
 
 import SwiftUI
+import OfdNetworkClient
 
 @main
 struct superkassa_iosApp: App {
+    let client = OfdTcpNetworkClient(headerSize: 18, timeoutMillis: 7000)
     var body: some Scene {
         WindowGroup {
             ContentView()

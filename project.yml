@@ -26,4 +26,4 @@ packages:
     from: 1.0.1
   SuperkassaReceiptRenderer:
     url: https://github.com/texport/superkassa-receipt-renderer.git
-    from: 1.0.2
+    from: 1.0.4

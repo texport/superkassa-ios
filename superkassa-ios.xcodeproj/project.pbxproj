@@ -347,7 +347,7 @@
 			repositoryURL = "https://github.com/texport/superkassa-receipt-renderer.git";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 1.0.2;
+				minimumVersion = 1.0.4;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */

@@ -23,7 +23,7 @@ packages:
     from: 1.1.0
   SuperkassaCore:
     url: https://github.com/texport/superkassa-core.git
-    from: 1.0.0
+    from: 1.0.1
   SuperkassaReceiptRenderer:
     url: https://github.com/texport/superkassa-receipt-renderer.git
     from: 1.0.2

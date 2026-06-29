@@ -11,13 +11,15 @@
 		5C5F41BA9837DCF23C44C944 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 58109D9F9BE5ED947B3C48F8 /* Assets.xcassets */; };
 		5D52F51DAA6D56B7C9D38526 /* OfdNetworkClient in Frameworks */ = {isa = PBXBuildFile; productRef = 7437F8F892A0937E9C4C5EE6 /* OfdNetworkClient */; };
 		A7D2840B378B08E9B20B774C /* superkassa_iosApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2240757AC6E35F555DB44F9 /* superkassa_iosApp.swift */; };
+		D06E6B6C7BEA0FCAC9EBC959 /* SuperkassaReceiptRenderer in Frameworks */ = {isa = PBXBuildFile; productRef = B5DC523000EF117D69F6D971 /* SuperkassaReceiptRenderer */; };
+		FED92BC45679A09763758ED0 /* SuperkassaCore in Frameworks */ = {isa = PBXBuildFile; productRef = D68130B224EF24656D6895D8 /* SuperkassaCore */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		58109D9F9BE5ED947B3C48F8 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		C2240757AC6E35F555DB44F9 /* superkassa_iosApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = superkassa_iosApp.swift; sourceTree = "<group>"; };
 		CD64CD7B3EB787E6538D2A0F /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
-		EFA06E8CDFD642D06A8D5CDB /* superkassa-ios.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "superkassa-ios.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		EFA06E8CDFD642D06A8D5CDB /* superkassa-ios.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = "superkassa-ios.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -26,6 +28,8 @@
 			buildActionMask = 2147483647;
 			files = (
 				5D52F51DAA6D56B7C9D38526 /* OfdNetworkClient in Frameworks */,
+				FED92BC45679A09763758ED0 /* SuperkassaCore in Frameworks */,
+				D06E6B6C7BEA0FCAC9EBC959 /* SuperkassaReceiptRenderer in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -76,6 +80,8 @@
 			name = "superkassa-ios";
 			packageProductDependencies = (
 				7437F8F892A0937E9C4C5EE6 /* OfdNetworkClient */,
+				D68130B224EF24656D6895D8 /* SuperkassaCore */,
+				B5DC523000EF117D69F6D971 /* SuperkassaReceiptRenderer */,
 			);
 			productName = "superkassa-ios";
 			productReference = EFA06E8CDFD642D06A8D5CDB /* superkassa-ios.app */;
@@ -88,7 +94,7 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = YES;
-				LastUpgradeCheck = 2650;
+				LastUpgradeCheck = 1430;
 				TargetAttributes = {
 					3D7220DA27563132171ECB94 = {
 						ProvisioningStyle = Automatic;
@@ -106,6 +112,8 @@
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
 				B2064A0FC747469571800B3C /* XCRemoteSwiftPackageReference "ofd-network-client" */,
+				B65D9ABF12B90FC530191A9A /* XCRemoteSwiftPackageReference "superkassa-core" */,
+				B96DB880CBF3791689B47D81 /* XCRemoteSwiftPackageReference "superkassa-receipt-renderer" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 7CDC84595AE768F34F7C1C40 /* Products */;
@@ -145,7 +153,6 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
-				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
@@ -179,7 +186,6 @@
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
 				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
@@ -192,7 +198,6 @@
 				MTL_FAST_MATH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
-				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_COMPILATION_MODE = wholemodule;
 				SWIFT_OPTIMIZATION_LEVEL = "-O";
 				SWIFT_VERSION = 5.0;
@@ -221,7 +226,6 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
-				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
@@ -255,7 +259,6 @@
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
 				GCC_DYNAMIC_NO_PIC = NO;
 				GCC_NO_COMMON_BLOCKS = YES;
@@ -275,7 +278,6 @@
 				ONLY_ACTIVE_ARCH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
-				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_VERSION = 5.0;
@@ -332,6 +334,22 @@
 				minimumVersion = 1.1.0;
 			};
 		};
+		B65D9ABF12B90FC530191A9A /* XCRemoteSwiftPackageReference "superkassa-core" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/texport/superkassa-core.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.0.1;
+			};
+		};
+		B96DB880CBF3791689B47D81 /* XCRemoteSwiftPackageReference "superkassa-receipt-renderer" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/texport/superkassa-receipt-renderer.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.0.2;
+			};
+		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
@@ -339,6 +357,16 @@
 			isa = XCSwiftPackageProductDependency;
 			package = B2064A0FC747469571800B3C /* XCRemoteSwiftPackageReference "ofd-network-client" */;
 			productName = OfdNetworkClient;
+		};
+		B5DC523000EF117D69F6D971 /* SuperkassaReceiptRenderer */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B96DB880CBF3791689B47D81 /* XCRemoteSwiftPackageReference "superkassa-receipt-renderer" */;
+			productName = SuperkassaReceiptRenderer;
+		};
+		D68130B224EF24656D6895D8 /* SuperkassaCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B65D9ABF12B90FC530191A9A /* XCRemoteSwiftPackageReference "superkassa-core" */;
+			productName = SuperkassaCore;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};
